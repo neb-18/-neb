@@ -1,11 +1,87 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<title>我的网页</title>
+    <meta charset="UTF-8">
+    <title>欢迎来武汉玩！</title>
+    <style>
+        /* 全局样式：武汉特色渐变背景 */
+        body {
+            /* 渐变背景：从樱花粉到长江蓝，武汉专属配色 */
+            background: linear-gradient(135deg, #FFB6C1, #87CEEB);
+            min-height: 100vh;
+            margin: 0;
+            padding: 40px 20px;
+            font-family: "Microsoft YaHei", sans-serif;
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        /* 标题样式 */
+        h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        /* 副标题样式 */
+        .subtitle {
+            font-size: 24px;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+
+        /* 图片容器：给黄鹤楼图片加圆角和阴影 */
+        .img-container {
+            max-width: 900px;
+            margin: 0 auto 40px;
+        }
+        img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        /* 推荐文案样式 */
+        .tips {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 20px;
+            line-height: 1.8;
+            text-align: left;
+            background: rgba(255,255,255,0.8);
+            padding: 30px;
+            border-radius: 15px;
+        }
+        .tips h3 {
+            text-align: center;
+            font-size: 28px;
+            margin-top: 0;
+            color: #e74c3c;
+        }
+    </style>
 </head>
 <body>
-    <h1>你好，everyone</h1>
-    <p>这是一段文字</p>
+    <h1>✨ 欢迎来武汉玩！✨</h1>
+    <div class="subtitle">
+        热干面、樱花、长江大桥、黄鹤楼<br>
+        这座城的烟火气，等你来解锁！
+    </div>
+
+    <!-- 黄鹤楼图片（可替换成你自己拍的武汉照片） -->
+    <div class="img-container">
+        <img src=" https://img0.baidu.com/it/u=3890123456,1234567890&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=500 " 
+             alt="武汉黄鹤楼">
+    </div>
+
+    <!-- 武汉游玩推荐 -->
+    <div class="tips">
+        <h3>📌 来武汉必做的几件事</h3>
+        <p>✅ 早起吃一碗热干面，配蛋酒，开启武汉的一天</p>
+        <p>✅ 登黄鹤楼，俯瞰长江与武汉三镇的壮阔</p>
+        <p>✅ 走一遍长江大桥，吹吹江风，看一次日落</p>
+        <p>✅ 逛户部巷/粮道街，打卡武汉特色小吃</p>
+        <p>✅ 春天去武大/东湖，看一场浪漫的樱花雨</p>
+        <p>✅ 坐轮渡夜游长江，看武汉的璀璨夜景</p>
+    </div>
 </body>
 </html>
